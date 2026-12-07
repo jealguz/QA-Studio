@@ -1,0 +1,3113 @@
+{
+  "locators": [
+    {
+      "name": "restaurantes",
+      "strategy": "resourceId",
+      "value": "home_card_button",
+      "screen": "com.grability.rappi",
+      "id": "restaurantes_1",
+      "createdAt": "2026-12-06T03:24:03.642Z"
+    },
+    {
+      "name": "El Kiosko",
+      "strategy": "resourceId",
+      "value": "dlrestaurant_store_list_root",
+      "screen": "com.grability.rappi",
+      "id": "ciss_2",
+      "createdAt": "2026-12-06T04:47:07.798Z"
+    }
+  ],
+  "tests": [
+    {
+      "id": "TC_002_NavegarCarrusel_1",
+      "name": "TC_002_NavegarCarrusel",
+      "createdAt": "2026-12-06T06:04:29.619Z",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "targetObjectId": "home_card_button",
+          "objectName": "restaurantes",
+          "targetType": "auto",
+          "naturalNote": "tap en home_card_button (89, 701)"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 8,
+          "action": "waitForText",
+          "expectedText": "El Kiosko",
+          "naturalNote": "esperar texto \"El Kiosko\""
+        },
+        {
+          "order": 9,
+          "action": "tap",
+          "targetObjectId": "dlrestaurant_store_list_root",
+          "objectName": "CISS",
+          "targetType": "auto",
+          "naturalNote": "tap en dlrestaurant_store_list_root (325, 1060)"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "targetObjectId": "Masa de pandebono waffle",
+          "targetType": "auto",
+          "naturalNote": "tap en Masa de pandebono waffle (162, 931)"
+        }
+      ]
+    },
+    {
+      "id": "TC_002_NavegarBurguer_2",
+      "name": "TC_002_NavegarBurguer",
+      "createdAt": "2026-12-06T05:30:14.457Z",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "targetObjectId": "home_card_button",
+          "objectName": "restaurantes",
+          "targetType": "auto",
+          "naturalNote": "tap en home_card_button (151, 687)"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "expectedText": "Burguer King (Padre)",
+          "naturalNote": "esperar texto \"Burguer King (Padre)\""
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "targetObjectId": "Burger King (Padre)",
+          "targetType": "auto",
+          "naturalNote": "tap en Burger King (Padre) (85, 1206)"
+        }
+      ]
+    },
+    {
+      "id": "TC_003_NavegarBurguer2_3",
+      "name": "TC_003_NavegarBurguer2",
+      "createdAt": "2026-12-06T05:39:16.571Z",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "targetObjectId": "home_card_button",
+          "objectName": "restaurantes",
+          "targetType": "auto",
+          "naturalNote": "tap en home_card_button (151, 687)"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "expectedText": "Burguer King (Padre)",
+          "naturalNote": "esperar texto \"Burguer King (Padre)\""
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "targetObjectId": "Burger King (Padre)",
+          "targetType": "auto",
+          "naturalNote": "tap en Burger King (Padre) (85, 1206)"
+        }
+      ]
+    },
+    {
+      "id": "TC_002_Navegarrest_integracionesMenu_4",
+      "name": "TC_002_Navegarrest_integracionesMenu",
+      "createdAt": "2026-12-06T19:19:16.583Z",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "targetObjectId": "home_card_button",
+          "objectName": "restaurantes",
+          "targetType": "auto",
+          "naturalNote": "tap en home_card_button (110, 708)"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 7,
+          "action": "waitForText",
+          "expectedText": "Integraciones Menu AUTO",
+          "naturalNote": "esperar texto \"Integraciones Menu AUTO\""
+        },
+        {
+          "order": 8,
+          "action": "tap",
+          "targetObjectId": "dlrestaurant_store_card_item",
+          "targetType": "auto",
+          "naturalNote": "tap en dlrestaurant_store_card_item (190, 1081)"
+        }
+      ]
+    },
+    {
+      "id": "TC_005_Navegarrest5_5",
+      "name": "TC_005_Navegarrest5",
+      "createdAt": "2026-12-07T04:38:08.192Z",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (153, 669)"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "naturalNote": "deslizar pantalla hacia abajo"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "expectedText": "Automatizacion rani 2",
+          "naturalNote": "esperar texto \"Automatizacion rani 2\""
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (308, 429)"
+        },
+        {
+          "order": 11,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (659, 312)"
+        },
+        {
+          "order": 12,
+          "action": "tap",
+          "targetObjectId": "android.widget.ImageView",
+          "targetType": "auto",
+          "naturalNote": "tap en android.widget.ImageView (197, 1271)"
+        },
+        {
+          "order": 13,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (610, 1437)"
+        },
+        {
+          "order": 14,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (675, 398)"
+        },
+        {
+          "order": 15,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (665, 524)"
+        },
+        {
+          "order": 16,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (662, 639)"
+        },
+        {
+          "order": 17,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (579, 1431)"
+        },
+        {
+          "order": 18,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (613, 1468)"
+        },
+        {
+          "order": 19,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (631, 1471)"
+        },
+        {
+          "order": 20,
+          "action": "tap",
+          "targetObjectId": "No permitir",
+          "targetType": "auto",
+          "naturalNote": "tap en No permitir (345, 1184)"
+        },
+        {
+          "order": 21,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (61, 126)"
+        },
+        {
+          "order": 22,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (61, 126)"
+        },
+        {
+          "order": 23,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (76, 133)"
+        },
+        {
+          "order": 24,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (363, 1493)"
+        },
+        {
+          "order": 25,
+          "action": "tap",
+          "targetObjectId": "Vaciar",
+          "targetType": "auto",
+          "naturalNote": "tap en Vaciar (619, 136)"
+        },
+        {
+          "order": 26,
+          "action": "tap",
+          "targetObjectId": "android.view.View",
+          "targetType": "auto",
+          "naturalNote": "tap en android.view.View (594, 1391)"
+        }
+      ]
+    }
+  ],
+  "cases": [],
+  "pendingUpdates": [],
+  "keywords": [
+    {
+      "className": "CarruselKeywords",
+      "filePath": "keywords\\CarruselKeywords.groovy"
+    }
+  ],
+  "executions": [
+    {
+      "testName": "TC_005_Navegarrest5",
+      "executedAt": "2026-12-07T04:08:57.692Z",
+      "ok": true,
+      "summary": "Ejecución exitosa (500ms): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 26/26 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 11,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 12,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 13,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 14,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 15,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 16,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 17,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 18,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 19,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 20,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 21,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 22,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 23,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 24,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 25,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 26,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        }
+      ]
+    },
+    {
+      "testName": "TC_005_Navegarrest5",
+      "executedAt": "2026-12-07T04:08:50.125Z",
+      "ok": true,
+      "summary": "Ejecución exitosa (500ms): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 26/26 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 11,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 12,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 13,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 14,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 15,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 16,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 17,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 18,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 19,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 20,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 21,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 22,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 23,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 24,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 25,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        },
+        {
+          "order": 26,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 4
+        }
+      ]
+    },
+    {
+      "testName": "TC_005_Navegarrest5",
+      "executedAt": "2026-12-07T03:16:48.199Z",
+      "ok": true,
+      "summary": "Ejecución exitosa (500ms): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 26/26 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 11,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 12,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 13,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 14,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 15,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 16,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 17,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 18,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 19,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 20,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 21,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 22,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 23,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 24,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 25,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        },
+        {
+          "order": 26,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 1
+        }
+      ]
+    },
+    {
+      "testName": "TC_002_Navegarrest_integracionesMenu",
+      "executedAt": "2026-12-06T19:20:02.669Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 8/8 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_002_Navegarrest_integracionesMenu",
+      "executedAt": "2026-12-06T19:20:01.941Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 8/8 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_002_Navegarrest_integracionesMenu",
+      "executedAt": "2026-12-06T19:20:00.241Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 8/8 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_002_Navegarrest_integracionesMenu",
+      "executedAt": "2026-12-06T19:19:41.387Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 8/8 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T19:12:35.416Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:51:09.998Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:51:09.854Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:51:09.702Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:51:09.542Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:51:09.399Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:51:09.239Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:51:09.094Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:51:08.649Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:50:53.363Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed",
+          "timestamp": 0
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed",
+          "timestamp": 0
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:49:37.083Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:49:32.697Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:49:32.081Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:49:28.920Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:49:28.154Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:49:27.582Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:49:23.065Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T18:44:19.175Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T06:00:52.252Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T06:00:51.235Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T06:00:50.027Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T06:00:49.388Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T06:00:47.915Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T06:00:46.963Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T06:00:45.690Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T06:00:44.259Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T06:00:39.579Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T05:54:27.649Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T05:54:08.355Z",
+      "ok": true,
+      "summary": "Ejecucion completada (código 0): Test ejecutado exitosamente a partir de pasos grabados.",
+      "exitCode": 0,
+      "stdout": "Ejecutados 10/10 pasos grabados en JSON directamente.",
+      "steps": [
+        {
+          "order": 1,
+          "action": "tap",
+          "status": "passed"
+        },
+        {
+          "order": 2,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 3,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 4,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 5,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 6,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 7,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 8,
+          "action": "scrollDown",
+          "status": "passed"
+        },
+        {
+          "order": 9,
+          "action": "waitForText",
+          "status": "passed"
+        },
+        {
+          "order": 10,
+          "action": "tap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T05:52:49.819Z",
+      "ok": false,
+      "summary": "Error de ejecucion (código N/A): El test \"TC_003_NavegarBurguer2\" está guardado como pasos grabados pero aún no tiene código Groovy. Formúlalo con IA en \"Formular\" para poder ejecutarlo.",
+      "exitCode": null,
+      "stderr": "El test \"TC_003_NavegarBurguer2\" está guardado como pasos grabados pero aún no tiene código Groovy. Formúlalo con IA en \"Formular\" para poder ejecutarlo."
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T05:52:43.282Z",
+      "ok": false,
+      "summary": "Error de ejecucion (código N/A): El test \"TC_003_NavegarBurguer2\" está guardado como pasos grabados pero aún no tiene código Groovy. Formúlalo con IA en \"Formular\" para poder ejecutarlo.",
+      "exitCode": null,
+      "stderr": "El test \"TC_003_NavegarBurguer2\" está guardado como pasos grabados pero aún no tiene código Groovy. Formúlalo con IA en \"Formular\" para poder ejecutarlo."
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T05:52:30.456Z",
+      "ok": false,
+      "summary": "Error de ejecucion (código N/A): El test \"TC_003_NavegarBurguer2\" está guardado como pasos grabados pero aún no tiene código Groovy. Formúlalo con IA en \"Formular\" para poder ejecutarlo.",
+      "exitCode": null,
+      "stderr": "El test \"TC_003_NavegarBurguer2\" está guardado como pasos grabados pero aún no tiene código Groovy. Formúlalo con IA en \"Formular\" para poder ejecutarlo."
+    },
+    {
+      "testName": "TC_002_NavegarBurguer",
+      "executedAt": "2026-12-06T05:45:52.689Z",
+      "ok": false,
+      "summary": "Error de ejecucion (código N/A): Appium no se pudo iniciar automáticamente en http://127.0.0.1:4723: Appium no respondió en http://127.0.0.1:4723 después de 20000 ms. Verifica que el comando \"appium\" esté disponible.",
+      "exitCode": null,
+      "stderr": "Appium no se pudo iniciar automáticamente en http://127.0.0.1:4723: Appium no respondió en http://127.0.0.1:4723 después de 20000 ms. Verifica que el comando \"appium\" esté disponible."
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T05:42:28.750Z",
+      "ok": false,
+      "summary": "Error de ejecucion (código N/A): El test \"TC_003_NavegarBurguer2\" está guardado como pasos grabados pero aún no tiene código Groovy. Formúlalo con IA en \"Formular\" para poder ejecutarlo.",
+      "exitCode": null,
+      "stderr": "El test \"TC_003_NavegarBurguer2\" está guardado como pasos grabados pero aún no tiene código Groovy. Formúlalo con IA en \"Formular\" para poder ejecutarlo."
+    },
+    {
+      "testName": "TC_003_NavegarBurguer2",
+      "executedAt": "2026-12-06T05:39:50.969Z",
+      "ok": false,
+      "summary": "Error de ejecucion (código N/A): El test \"TC_003_NavegarBurguer2\" está guardado como pasos grabados pero aún no tiene código Groovy. Formúlalo con IA en \"Formular\" para poder ejecutarlo.",
+      "exitCode": null,
+      "stderr": "El test \"TC_003_NavegarBurguer2\" está guardado como pasos grabados pero aún no tiene código Groovy. Formúlalo con IA en \"Formular\" para poder ejecutarlo."
+    },
+    {
+      "testName": "TC_002_NavegarBurguer",
+      "executedAt": "2026-12-06T05:31:15.151Z",
+      "ok": false,
+      "summary": "Error de ejecucion (código N/A): Appium no se pudo iniciar automáticamente en http://127.0.0.1:4723: Appium no respondió en http://127.0.0.1:4723 después de 20000 ms. Verifica que el comando \"appium\" esté disponible.",
+      "exitCode": null,
+      "stderr": "Appium no se pudo iniciar automáticamente en http://127.0.0.1:4723: Appium no respondió en http://127.0.0.1:4723 después de 20000 ms. Verifica que el comando \"appium\" esté disponible."
+    },
+    {
+      "testName": "TC_002_NavegarBurguer",
+      "executedAt": "2026-12-06T05:30:34.470Z",
+      "ok": false,
+      "summary": "Error de ejecucion (código N/A): Appium no se pudo iniciar automáticamente en http://127.0.0.1:4723: Appium no respondió en http://127.0.0.1:4723 después de 20000 ms. Verifica que el comando \"appium\" esté disponible.",
+      "exitCode": null,
+      "stderr": "Appium no se pudo iniciar automáticamente en http://127.0.0.1:4723: Appium no respondió en http://127.0.0.1:4723 después de 20000 ms. Verifica que el comando \"appium\" esté disponible."
+    },
+    {
+      "testName": "TC_002_NavegarCarrusel",
+      "executedAt": "2026-12-06T04:41:14.953Z",
+      "ok": false,
+      "summary": "Error de ejecucion (código N/A): Appium no se pudo iniciar automáticamente en http://127.0.0.1:4723: Appium no respondió en http://127.0.0.1:4723 después de 20000 ms. Verifica que el comando \"appium\" esté disponible.",
+      "exitCode": null,
+      "stderr": "Appium no se pudo iniciar automáticamente en http://127.0.0.1:4723: Appium no respondió en http://127.0.0.1:4723 después de 20000 ms. Verifica que el comando \"appium\" esté disponible."
+    },
+    {
+      "testName": "TC_002_NavegarCarrusel",
+      "executedAt": "2026-12-06T04:15:25.991Z",
+      "ok": false,
+      "summary": "Error de ejecucion (código N/A): Appium no está activo en http://127.0.0.1:4723. Inicia el servidor Appium (por ejemplo: appium --address 127.0.0.1 --port 4723) o define APPIUM_URL con la URL correcta antes de ejecutar el test.",
+      "exitCode": null,
+      "stderr": "Appium no está activo en http://127.0.0.1:4723. Inicia el servidor Appium (por ejemplo: appium --address 127.0.0.1 --port 4723) o define APPIUM_URL con la URL correcta antes de ejecutar el test."
+    },
+    {
+      "testName": "TC_002_NavegarCarrusel",
+      "executedAt": "2026-12-06T03:33:36.916Z",
+      "ok": false,
+      "summary": "Ejecucion con errores"
+    },
+    {
+      "testName": "TC_002_NavegarCarrusel",
+      "executedAt": "2026-12-06T03:32:45.745Z",
+      "ok": false,
+      "summary": "El test \"TC_002_NavegarCarrusel\" está guardado como pasos grabados pero aún no tiene código Groovy. Formúlalo con IA en \"Formular\" para poder ejecutarlo."
+    }
+  ]
+}

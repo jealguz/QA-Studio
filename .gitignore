@@ -1,0 +1,16 @@
+# Dependencias y compilados
+node_modules/
+dist/
+build/
+
+# Variables de entorno y credenciales
+.env.*.local
+
+# Evidencia pesada y corridas temporales
+workspace/recordings/*.mp4
+workspace/runs/
+
+# Archivos de sistema y editores
+.DS_Store
+Thumbs.db
+config.bat
